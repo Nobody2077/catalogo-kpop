@@ -1,6 +1,6 @@
-/* Revisa la página en celular y PC. Uso: node herramientas/capturas.js <carpeta de salida> */
+/* Revisa la página en celular y PC. Uso: node herramientas/capturas.js <carpeta de salida> [dirección web] */
 const {chromium}=require('./navegador');const path=require('path');
-const sal=process.argv[2],url=require('url').pathToFileURL(path.join(__dirname,'../index.html')).href;
+const sal=process.argv[2],url=process.argv[3]||require('url').pathToFileURL(path.join(__dirname,'../index.html')).href;
 (async()=>{const b=await chromium.launch({channel:'msedge',headless:true});
 const caso=async(n,w,h,movil)=>{const c=await b.newContext({viewport:{width:w,height:h},isMobile:movil,hasTouch:movil});const p=await c.newPage(),err=[];p.on('pageerror',e=>err.push(e.message));p.on('console',m=>m.type()==='error'&&err.push(m.text()));
  for(const [k,r] of [['inicio','/'],['grupo','/grupo/bts'],['vacio','/grupo/aespa'],['ficha','/producto/skz-photocards'],['categorias','/categorias'],['rama','/rama/danmei'],['contacto','/contacto']]){

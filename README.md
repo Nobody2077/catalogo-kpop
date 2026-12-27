@@ -1,5 +1,7 @@
 # Catálogo K-pop
 
+**[Ver la muestra en vivo →](https://nobody2077.github.io/catalogo-kpop/)**
+
 Muestra de un catálogo web para una tienda de productos de K-pop, BL y danmei. Se busca por grupo o por tipo de producto y se pregunta por WhatsApp con el mensaje ya escrito. No tiene precios ni carrito.
 
 ![Recorrido por el catálogo en celular, tableta y computadora](media/demo.gif)
