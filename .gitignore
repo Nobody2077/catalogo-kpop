@@ -1,0 +1,13 @@
+# privado: notas, chats, fotos de la tienda y originales
+/fuentes/
+/docs/
+/demo/
+img/gemini/
+NOTAS_PRIVADAS.md
+COMO_LO_HICIMOS.md
+LISTA_PARA_FOTOS.md
+# rutas de esta PC y herramientas viejas
+herramientas/local.sh
+herramientas/demo_*
+herramientas/videos_muestra.js
+node_modules/
